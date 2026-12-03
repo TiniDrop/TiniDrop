@@ -1,46 +1,48 @@
 # TiniDrop
 
-Share files, track views, collect signatures.
+Data rooms and tracked links for fundraising and deals.
 
-TiniDrop is for founders, freelancers, sales teams, and agencies who send a deck or a contract and then sit in the dark. You drop a PDF, a pitch deck, a proposal, a contract, a ZIP, or an HTML file. You get a link. Then you see who opened it, which pages they stayed on, and when it is worth following up.
+TiniDrop is a hosted pitch and data-room product from Würzburg, Germany. A founder sends a deck, a proposal, or a diligence folder, then sees who opened it, which pages they read, and whether they signed. Page analytics, signatures, NDAs, and investor links sit on one account. When the pitch should be a page rather than a PDF, the same account hosts HTML and ZIP.
 
-**[tinidrop.com](https://tinidrop.com)** · Germany · English, Spanish, Portuguese, German, French, Arabic, Japanese
+**[tinidrop.com](https://tinidrop.com)** · Würzburg, Germany · English, Spanish, Portuguese, German, French, Arabic, Japanese
 
 <p align="center">
   <img src="assets/homepage.png" alt="TiniDrop homepage" width="820" />
 </p>
 
-## Share a file as a link
+## Data rooms
 
-PDFs, decks, proposals, contracts, and images open in the browser. Recipients do not have to download anything or create an account. Folders upload as a set of files. HTML and ZIP with `index.html` become a live site on `*.tinidrop.app` (custom domain on paid plans).
+Pro Max is the data room: folders, per-file and group permissions, written Q&A, an audit log, and deal tasks. The room is for seed through Series A diligence, on a published price, from the same account that already sent the deck.
 
-<p align="center">
-  <img src="assets/scene-upload.png" alt="Upload a file from your desk" width="520" />
-</p>
+## Tracked investor links
 
-## See who opened it
-
-View counts are on Free. Paid plans add who opened the link, when, and an email when they come back. Pro adds time on each page, so you know whether they skimmed slide 1 or actually read the pricing.
+PDFs, decks, proposals, and contracts open in the browser. The recipient does not download a file or create an account. View counts are on Free. Paid plans add who opened the link, when, and an email when they return. Pro adds time on each page.
 
 <p align="center">
   <img src="assets/scene-link.png" alt="Copy a shareable link" width="520" />
 </p>
 
-## Signatures, NDAs, and locks
+## Signatures and locks
 
-Solo can require a signature before the file opens. Pro adds multi-party signing and an NDA gate. Password, view-only, watermark, email capture, and screenshot protection sit on the same link — you turn them on per file, not as a separate product.
+Solo can require a signature before the file opens. Pro adds multi-party signing and an NDA the viewer accepts before the file opens. Password, view-only, watermark, email capture, and screenshot protection sit on the same link.
 
 <p align="center">
   <img src="assets/scene-pdf.png" alt="Read a document in the browser" width="520" />
 </p>
 
-## Sites, data rooms, automation
+## Pitch pages
 
-A ZIP of a Vite or static build is a hosted demo: HTTPS, no Git, no CI. Pro Max adds data rooms (groups, Q&A, audit log, deal tasks) for diligence. Solo and above get an API, webhooks, and file-request links so the other person can send you a file without an account. There is a [CLI](https://github.com/TiniDrop/cli) and [API docs](https://tinidrop.com/api-docs).
+A folder of files uploads as a set. HTML, and a ZIP with `index.html`, becomes a live site on `*.tinidrop.app`. A custom domain is on paid plans. A static build is a hosted demo: HTTPS, no Git, no CI.
+
+<p align="center">
+  <img src="assets/scene-upload.png" alt="Upload a file from your desk" width="520" />
+</p>
+
+Solo and above also get an API, webhooks, and file-request links, so the other side can send a file back without an account. There is a [CLI](https://github.com/TiniDrop/cli) and [API docs](https://tinidrop.com/api-docs).
 
 ## Pricing
 
-Numbers below are monthly, from the live product. Yearly billing is on the site. No card for Free.
+Monthly prices from the live product. Yearly billing is on the site. No card for Free.
 
 | Plan | Price | Fit |
 | --- | --- | --- |
