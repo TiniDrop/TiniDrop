@@ -69,4 +69,4 @@ The product itself is private. These are the public pieces.
 
 ## Contact
 
-[hello@tinidrop.com](mailto:hello@tinidrop.com) · [tinidrop.com](https://tinidrop.com) · [API](https://tinidrop.com/api-docs) · [LinkedIn](https://linkedin.com/company/tinidrop)
+[hello@tinidrop.com](mailto:hello@tinidrop.com) · [tinidrop.com](https://tinidrop.com) · [API](https://tinidrop.com/api-docs) · [LinkedIn](https://linkedin.com/company/tinidrop) · [X](https://x.com/tinidrophq) · [Instagram](https://www.instagram.com/tinidrop/) · [Facebook](https://www.facebook.com/p/TiniDrop-61590698865356/)
