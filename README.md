@@ -12,7 +12,7 @@ TiniDrop is a hosted pitch and data-room product from Würzburg, Germany. A foun
 
 ## Data rooms
 
-Pro Max is the data room: folders, per-file and group permissions, written Q&A, an audit log, and deal tasks. The room is for seed through Series A diligence, on a published price, from the same account that already sent the deck.
+Data rooms start on Pro with 3 rooms. Pro Max adds unlimited rooms and file-level permissions, with folders, written Q&A, an audit log, and deal tasks. The room is for seed through Series A diligence, on a published price, from the same account that already sent the deck. Pro Max has a 14-day free trial.
 
 ## Tracked investor links
 
@@ -32,7 +32,7 @@ Solo can require a signature before the file opens. Pro adds multi-party signing
 
 ## Pitch pages
 
-A folder of files uploads as a set. HTML, and a ZIP with `index.html`, becomes a live site on `*.tinidrop.app`. A custom domain is on paid plans. A static build is a hosted demo: HTTPS, no Git, no CI.
+A folder of files uploads as a set. HTML, and a ZIP with `index.html`, becomes a live site on `*.tinidrop.app`. A custom domain for websites starts on Starter, and for documents on Pro. A static build is a hosted demo: HTTPS, no Git, no CI.
 
 <p align="center">
   <img src="assets/scene-upload.png" alt="Upload a file from your desk" width="520" />
@@ -42,15 +42,15 @@ Solo and above also get an API, webhooks, and file-request links, so the other s
 
 ## Pricing
 
-Monthly prices from the live product. Yearly billing is on the site. No card for Free.
+Monthly prices from the live product. Yearly billing is on the site. No card for Free. Files are stored in the EU.
 
 | Plan | Price | Fit |
 | --- | --- | --- |
 | **Free** | $0 | 5 MB per file, 1 file + 1 website, 30-day links, QR, view counts, in-browser PDF/HTML |
-| **Starter** | $7 | Permanent links, no TiniDrop branding, 25 MB, who viewed, email alerts, custom domain |
+| **Starter** | $7 | Permanent links, no TiniDrop branding, 25 MB, who viewed, email alerts, custom domain for websites |
 | **Solo** | $15 | Password, disable download, eSign gate, vanity slug, API, webhooks, file requests, 75 MB |
-| **Pro** | $35 | Page analytics, NDA, watermark, multi-party eSign, email capture, 5 team seats |
-| **Pro Max** | $99 | Data rooms, audit log, Q&A, screenshot protection, larger files and storage |
+| **Pro** | $35 | Data rooms (3), page analytics, NDA, watermark, multi-party eSign, custom domain for documents, 5 team seats |
+| **Pro Max** | $99 | Unlimited data rooms, file-level permissions, audit log, Q&A, screenshot protection, 10 team seats, 14-day free trial |
 
 [Full comparison](https://tinidrop.com/pricing)
 
