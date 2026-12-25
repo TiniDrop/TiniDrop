@@ -1,5 +1,7 @@
 # TiniDrop
 
+**English** · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [العربية](README.ar.md) · [日本語](README.ja.md)
+
 Data rooms and tracked links for fundraising and deals.
 
 TiniDrop is a hosted pitch and data-room product from Würzburg, Germany. A founder sends a deck, a proposal, or a diligence folder, then sees who opened it, which pages they read, and whether they signed. Page analytics, signatures, NDAs, and investor links sit on one account. When the pitch should be a page rather than a PDF, the same account hosts HTML and ZIP.
